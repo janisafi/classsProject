@@ -1,4 +1,4 @@
-const style = {
+export const style = {
   boxWidth: "xl:max-w-[1280px] w-full",
 
   heading2:
@@ -18,13 +18,13 @@ const style = {
 };
 
 export const layout = {
-  section: `flex md:flex-row flex-col ${Style.paddingY}`,
-  sectionReverse: `flex md:flex-row flex-col-reverse ${Style.paddingY}`,
+  section: `flex md:flex-row flex-col ${style.paddingY}`,
+  sectionReverse: `flex md:flex-row flex-col-reverse ${style.paddingY}`,
 
-  sectionImgRevese: `flex-1 flex ${Style.flexCenter} md:mr-10 mr-0 md:mt-0 mt-10 relative `,
-  sectionInfo: `flex-1 flex ${Style.flexCenter} md:ml-10 ml-0  md:mt-0 mt-10 relotive `,
+  sectionImgRevese: `flex-1 flex ${style.flexCenter} md:mr-10 mr-0 md:mt-0 mt-10 relative `,
+  sectionInfo: `flex-1 flex ${style.flexCenter} md:ml-10 ml-0  md:mt-0 mt-10 relotive `,
 
-  sectionInfo: `flex-1 ${Style.flexStart} flex-col`,
+  sectionInfo: `flex-1 ${style.flexStart} flex-col`,
 };
 
 export default style;

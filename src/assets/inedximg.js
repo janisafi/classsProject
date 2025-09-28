@@ -4,7 +4,7 @@ import binance from "./binance.png";
 import card from "./card.png";
 import discount from "./Discount.svg";
 import close from "./close.svg";
-import coinbase from "./coinbase.png";
+// import coinbase from "./coinbase.png";
 import dropbox from "./dropbox.png";
 import google from "./google.svg";
 import facebook from "./facebook.svg";
@@ -24,7 +24,7 @@ export {
   Shield,
   Send,
   twitter,
-linkedin,
+  linkedin,
   instagram,
   airbnb,
   bill,

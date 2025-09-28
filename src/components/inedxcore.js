@@ -25,4 +25,5 @@ export {
   stats,
   Testimonial,
   Getstart,
+  feedback,
 };
