@@ -208,3 +208,22 @@ export const clients = [
     logo: dropbox,
   },
 ];
+
+export const navlink1 = [
+  {
+    title: "Home",
+    link: "#home",
+  },
+  {
+    title: "About",
+    link: "#a bout",
+  },
+  {
+    title: "Servises",
+    link: "#servises",
+  },
+  {
+    title: "Conten",
+    link: "#content",
+  },
+];
